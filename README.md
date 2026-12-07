@@ -2,7 +2,7 @@
  
 # Hi, I'm Salah 👋
  
-**Cybersecurity major · Full-stack developer · Competitive programmer**
+**Cybersecurity major · WEB developer · Competitive programmer**
  
 📍 Cairo, Egypt · 🎓 AAST · Class of 2028
  
