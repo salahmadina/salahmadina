@@ -2,7 +2,7 @@
  
 # Hi, I'm Salah 👋
  
-**Cybersecurity major · WEB developer · Competitive programmer**
+**Cybersecurity major · Full-stack developer · Competitive programmer**
  
 📍 Cairo, Egypt · 🎓 AAST · Class of 2028
  
@@ -115,14 +115,9 @@ I study Computer Science (Cybersecurity major) at **AAST**, and I build real pro
  
 <div align="center">
  
-<img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
-<img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most used languages" />
- 
-<img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time" />
+
  
 <img src="https://streak-stats.demolab.com/?user=salahmadina&theme=tokyonight&hide_border=true" alt="GitHub streak" />
- 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=salahmadina&theme=tokyo-night&hide_border=true" alt="Contribution graph" />
  
 <img src="https://raw.githubusercontent.com/salahmadina/salahmadina/output/github-snake.svg" alt="Contribution snake" />
  
