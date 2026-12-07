@@ -115,12 +115,16 @@ I study Computer Science (Cybersecurity major) at **AAST**, and I build real pro
  
 <div align="center">
  
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=salahmadina&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=86400" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=salahmadina&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Top languages" />
+<img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
+<img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most used languages" />
+ 
+<img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time" />
  
 <img src="https://streak-stats.demolab.com/?user=salahmadina&theme=tokyonight&hide_border=true" alt="GitHub streak" />
  
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=salahmadina&theme=tokyo-night&hide_border=true" alt="Contribution graph" />
+ 
+<img src="https://raw.githubusercontent.com/salahmadina/salahmadina/output/github-snake.svg" alt="Contribution snake" />
  
 </div>
  
