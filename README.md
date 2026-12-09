@@ -89,7 +89,6 @@ I study Computer Science (Cybersecurity major) at **AAST**, and I build real pro
 | Project | What it does | Stack |
 |---|---|---|
 | 🐟 [**Al-Mina Fish**](https://alminafish.netlify.app) | Business website for an Egyptian fish import/export company (volunteer work). Helped the client reach international buyers and close export deals. | HTML, CSS, JavaScript, Netlify |
-| 👗 [**Heba Konsoua HK**](https://hebakonsouahk.com) | Live Shopify store for an Egyptian fashion brand: custom Liquid theme, collections, variants, domain/DNS, payments, shipping, SEO. | Shopify, Liquid, HTML/CSS/JS |
 | 🎟️ [**UEMS**](https://github.com/salahmadina/UEMS) | University event management system, 3-tier, 24 requirements. Role-based access, booking-conflict rules, student/organizer/admin workflows. | Java, Spring Boot, JDBC, Thymeleaf |
 | 🔐 [**BruteX**](https://github.com/salahmadina/BruteX) | Python CLI toolkit for hash cracking (MD5/SHA-256) and password strength analysis. No external dependencies. For authorized testing and CTFs only. | Python |
 | 🚗 [**Sparkle Wash**](https://github.com/salahmadina/Sparkle-wash) | Car wash booking platform with authentication, time-slot booking and location integration. | PHP, MySQL |
